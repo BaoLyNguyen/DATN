@@ -1,0 +1,9 @@
+spring boot là gì?
+file pom.xml của spring boot có ý nghĩa gì?
+File cấu hình mặc định của Spring Boot thường có tên gì?
+
+
+
+- admin: landing page - course detail - qlkh - ql video - ql quiz - ql giảm giá (chỉ show) 
+- user: thêm vào giỏ - mua - thanh toán - học - chatbot - quiz - cert - email cert
+- admin: thống kê cert
